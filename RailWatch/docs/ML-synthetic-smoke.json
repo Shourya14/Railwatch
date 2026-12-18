@@ -1,0 +1,56 @@
+{
+  "labels": [
+    "rail_gap",
+    "obstruction",
+    "surface_defect",
+    "no_defect"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "per_class": {
+    "rail_gap": {
+      "precision": null,
+      "recall": 0.0,
+      "support": 1
+    },
+    "obstruction": {
+      "precision": null,
+      "recall": 0.0,
+      "support": 1
+    },
+    "surface_defect": {
+      "precision": 0.25,
+      "recall": 1.0,
+      "support": 1
+    },
+    "no_defect": {
+      "precision": null,
+      "recall": 0.0,
+      "support": 1
+    }
+  }
+}

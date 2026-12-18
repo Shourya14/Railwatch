@@ -1,0 +1,17 @@
+services:
+  railwatch:
+    build:
+      context: .
+      args:
+        INSTALL_ML: ${INSTALL_ML:-false}
+    ports:
+      - "8000:8000"
+    environment:
+      RAILWATCH_API_KEY: ${RAILWATCH_API_KEY:?Set the device API key in .env}
+      RAILWATCH_INSPECTOR_KEY: ${RAILWATCH_INSPECTOR_KEY:?Set a distinct inspector key in .env}
+      RAILWATCH_MODEL: ${RAILWATCH_MODEL:-}
+    volumes:
+      - railwatch-data:/data
+      - ./models:/models:ro
+volumes:
+  railwatch-data:

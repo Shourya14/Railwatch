@@ -1,0 +1,12 @@
+.env
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.gradle/
+local.properties
+build/
+*.pt
+models/
